@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "buildCommand": "cd backend && npm install && npx prisma generate",
+  "outputDirectory": "frontend",
+  "routes": [
+    { "src": "/api/(.*)", "dest": "/api/index.js" },
+    { "src": "/(.*)", "dest": "/frontend/$1" }
+  ]
+}
